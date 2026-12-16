@@ -1,0 +1,13 @@
+- id: about
+  label: About Me
+- id: research
+  label: Research
+- id: teaching
+  label: Teaching
+- id: work
+  label: Industry
+- id: awards
+  label: Recognitions
+- id: misc
+  label: Misc
+

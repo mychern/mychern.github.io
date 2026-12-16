@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  {% include head.html %}
+  <body class="has-custom-cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <div class="page-container">
+      {% include sidebar.html %}
+
+      <div class="content">
+        {{ content }}
+      </div>
+    </div>
+
+    {% include modal.html %}
+
+    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+    <script src="{{ '/cursor.js' | relative_url }}"></script>
+  </body>
+</html>
+

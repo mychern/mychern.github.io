@@ -1,0 +1,18 @@
+- org: Google
+  subtitle: "4&times; SWE intern"
+  entries:
+    - title: "Summer 2025 &mdash; Google Ads Privacy and Data Governance (APDG)"
+      detail: "Built data and interactive feedback pipelines to automate privacy documentation writing and review processes using experimental fine-tuned Gemini APIs."
+    - title: "Summer 2024 &mdash; YouTube Nitrate Pay-Gated Content Recommendation"
+      detail: "Data pipeline construction and fine-tuning ML models for content recommendations."
+    - title: "Summer 2023 &mdash; Over-the-Top (OTT) Platform Service"
+      detail: "Wrote an end-to-end DVR testing system for streaming services, reducing bug detection time from days to hours."
+    - title: "Summer 2022 &mdash; YouTube Commerce Payments Backend"
+      detail: "Wrote RPC server features for non-recurring plan listing and fulfillment."
+
+- org: Venture Capital
+  subtitle: "2020&ndash;2021"
+  entries:
+    - title: "Gap year working on tech-focused early-stage investments"
+      detail: "At Nantucket (Summer 2021), ZhenFund (Spring 2021), K2VC (Fall 2020), and Ivy Capital (Summer 2020). Besides managerial and investment analytical experiences, I built a portfolio management visualization tool (JavaScript) and a market research scraper (Python)."
+

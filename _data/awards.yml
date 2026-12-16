@@ -1,0 +1,55 @@
+groups:
+  - id: phd
+    heading: PhD
+    items:
+      - title: "STOC'26 Best Paper Award"
+      - title: "IC3 Hackathon 2nd Place Winner (2026)"
+        detail: 'Came with a 0.5 ETH prize, for the &ldquo;Trustless Agent&rdquo; project based on <a href="https://arxiv.org/abs/2606.03771" target="_blank">this paper</a> on agent property auditing; also won 3rd place for &ldquo;Funniest Presentation.&rdquo; For more detail, see the <a href="https://ic3research.org/ic3-blockchain-camp-2026/" target="_blank">official post</a> under &ldquo;Hackathon Winners.&rdquo;'
+      - title: "Stanford Thrive Fellowship (+$1,000 per quarter)"
+      - title: "Stanford School of Engineering Fellowship"
+        detail: "(covering first-year PhD costs, such as rotations, by the school)"
+      - title: "Cornell Fellowship"
+        detail: "(exempted from required TAships during PhD)"
+      - title: "UW Allen School Computer Science &amp; Engineering Research Fellowship (CSERF)"
+        detail: "(for top first-year PhD admits, +$3,000/year stipend)"
+      - title: "Yale Sterling Prize Fellowship"
+        detail: "(for top 4 first-year PhD admits, +$3,000/year stipend)"
+
+  - id: college
+    heading: College
+    items:
+      - title: 'Johns Hopkins <a href="https://apply.jhu.edu/tuition-aid/types-of-financial-aid/need-based-scholarships/hodson-scholars/" target="_blank">Hodson Trust Scholar</a>'
+        detail: "(for top 20 first-year undergrad admits) &mdash; $156,000 scholarship over four years"
+      - title: 'UPenn <a href="https://curf.upenn.edu/scholars-programs/benjamin-franklin-scholars" target="_blank">Ben Franklin Scholar</a>'
+        detail: "(for top first-year undergrad admits)"
+      - title: "Putnam Competition"
+        detail: "&mdash; Score of 21, ranked ~769 (2023)"
+      - title: "Google MLthon (for interns) Finalist"
+      - title: "Tau Beta Pi Inductee"
+        detail: "&mdash; Top 12.5% of the graduating engineering class at the end of the third year"
+      - title: "Magna Cum Laude"
+        detail: "&mdash; Top 5-15% of the graduating engineering class at the time of graduation"
+
+  - id: high-school
+    heading: High School
+    items:
+      - title: 'Regeneron Science Talent Search <a href="https://www.societyforscience.org/regeneron-sts/2020-scholars/" target="_blank">2020 Scholar</a>'
+        links:
+          - label: arXiv
+            url: "https://arxiv.org/abs/2001.08075"
+      - title: "Shing-Tung Yau High School Science Awards"
+        detail: '&mdash; North America Regional 1st Prize; <a href="https://ymsc.tsinghua.edu.cn/en/info/1024/1166.htm" target="_blank">Global Honorable Mention (Top 10) in CS</a>, 2018'
+        links:
+          - label: arXiv
+            url: "https://arxiv.org/abs/2001.08075"
+      - title: "Michigan SEFMD, 2019"
+        detail: "&mdash; State Second Prize in Engineering; First in Engineering Mechanics Category"
+        links:
+          - label: arXiv
+            url: "https://arxiv.org/abs/2001.08075"
+      - title: "Michigan SEFMD, 2018"
+        detail: "&mdash; Category Honorable Mention"
+        links:
+          - label: JBiSE
+            url: "https://www.scirp.org/journal/paperinformation?paperid=84902"
+      - title: "AIME Qualifier"

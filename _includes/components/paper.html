@@ -1,0 +1,63 @@
+{% assign paper = include.paper %}
+{% assign formatted_authors = paper.authors | replace: "Mark Chen", '<span style="text-decoration: underline;">Mark Chen</span>' %}
+{% assign details_body = paper.content | strip %}
+<div class="paper">
+  <div class="title">
+    {% if paper.popup %}
+    <a href="#" class="popup-trigger" data-popup="{{ paper.popup }}">{{ paper.title }}</a>
+    {% elsif paper.link %}
+    <a href="{{ paper.link }}" target="_blank">{{ paper.title }}</a>
+    {% else %}
+    {{ paper.title }}
+    {% endif %}
+  </div>
+
+  <div class="authors-and-venue">
+    <div class="authors">{{ formatted_authors }}</div>
+    {% if paper.venue or paper.extra_venues %}
+    <div class="venue">
+      {% if paper.venue %}
+      <div class="venue-badge"{% if paper.award or paper.extra_venues %} style="text-align: right;"{% endif %}>
+        {%- if paper.award -%}
+        <span style="display: inline; color: #DD5E33;">
+          {%- if paper.award_url -%}
+          <a href="{{ paper.award_url }}" target="_blank" style="color: inherit; text-decoration: underline;">{{ paper.award }}</a>
+          {%- else -%}
+          {{ paper.award }}
+          {%- endif %} at </span>
+        {%- endif -%}
+        {{ paper.venue -}}
+      </div>
+      {% endif %}
+      {% for extra in paper.extra_venues %}
+      <div class="venue-badge" style="text-align: right;">{{ extra }}</div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  {% if details_body != "" or paper.fun_facts %}
+  <ul class="notes">
+    {% if details_body != "" %}
+    <li>
+      <details class="note-fold">
+        <summary>Details &amp; Contributions</summary>
+        {{ details_body }}
+      </details>
+    </li>
+    {% endif %}
+    {% if paper.fun_facts %}
+    <li>
+      <details class="note-fold">
+        <summary>Fun Facts</summary>
+        <ul>
+          {% for fact in paper.fun_facts %}
+          <li>{{ fact }}</li>
+          {% endfor %}
+        </ul>
+      </details>
+    </li>
+    {% endif %}
+  </ul>
+  {% endif %}
+</div>

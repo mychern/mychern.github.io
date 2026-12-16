@@ -1,0 +1,19 @@
+title: Mark Chen
+email: cmark@cs.stanford.edu
+github_username: mychern
+google_scholar_url: "https://scholar.google.com/citations?hl=en&user=Ao4F6UYAAAAJ"
+google_site_verification: xvD194KsBxeaW40tr48z5nGiEF-zbgEgpTNHhK2AMu8
+site_url: "https://mychern.github.io"
+
+# Allow future dates for upcoming conference publications
+future: true
+
+collections:
+  pubs:
+    output: false
+
+exclude:
+  - README.md
+  - _templates/
+  - vendor/
+  - .DS_Store

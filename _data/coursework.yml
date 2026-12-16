@@ -1,0 +1,10 @@
+undergrad:
+  - area: "CS &mdash; Theory"
+    courses: "Advanced Cryptography (intersecting TFNP), Intro to Cryptography, Unconditional Lower Bounds &amp; Derandomization, Computational Complexity, Analysis of Algorithms, Quantum Computing."
+  - area: "CS &mdash; Systems"
+    courses: "Distributed Systems, Computer Networks, Competitive Programming, Blockchain, Databases, Systems Programming, Data Structures."
+  - area: "Mathematics"
+    courses: "Modern Analysis I&amp;II, Modern Algebra I&amp;II, Functions of Complex Variables, Topology."
+  - area: "Physics"
+    courses: "Accelerated Intro to Physics I&amp;II (Kleppner &amp; Kolenkow for Mechanics; Purcell &amp; Morin for E&amp;M; quantum mechanics via A.&nbsp;P. French)."
+

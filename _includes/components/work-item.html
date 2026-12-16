@@ -1,0 +1,16 @@
+{% assign item = include.item %}
+<div class="internship">
+  <div class="left">
+    <div>{{ item.org }}</div>
+    <div class="year">{{ item.subtitle }}</div>
+  </div>
+  <div class="right">
+    {% for entry in item.entries %}
+    <div class="entry">
+      <div class="class">{{ entry.title }}</div>
+      <div class="detail">{{ entry.detail }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+

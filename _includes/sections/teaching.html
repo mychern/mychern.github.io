@@ -1,0 +1,30 @@
+<h2 id="teaching">Teaching</h2>
+
+<h3 id="ta">Teaching Assistant</h3>
+<p><em>Duties include weekly office hours, grading, and occasionally contributing homework or exam questions.</em></p>
+
+{% for item in site.data.teaching.ta %}
+  {% include components/teaching-item.html item=item %}
+{% endfor %}
+
+<h3 id="seminars">Seminars &amp; Talks Given</h3>
+<ul>
+  {% for item in site.data.teaching.seminars %}
+  <li><em>{{ item.term }}</em> {{ item.html }}</li>
+  {% endfor %}
+</ul>
+
+<h3 id="notes">Typed Notes &amp; Scribing</h3>
+<ul>
+  {% for item in site.data.teaching.notes %}
+  <li><em>{{ item.course }}</em> {{ item.html }}</li>
+  {% endfor %}
+</ul>
+
+<h3 id="programs">Programs</h3>
+<ul>
+  {% for item in site.data.teaching.programs %}
+  <li>{{ item.html }}</li>
+  {% endfor %}
+</ul>
+

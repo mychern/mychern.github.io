@@ -1,0 +1,43 @@
+ta:
+  - role: TA
+    term: Spring 2026
+    course: Intro to Cryptography (COMS 3262)
+    detail: "Columbia University &mdash; final enrollment: 29 students"
+  - role: TA
+    term: Spring 2026
+    course: Analysis of Algorithms (CSOR 4231)
+    detail: "Columbia University &mdash; final enrollment: 130+ students"
+  - role: TA
+    term: Fall 2023
+    course: Introduction to Computational Complexity (COMS 4236)
+    detail: "Columbia University &mdash; final enrollment: 30+ students"
+  - role: TA
+    term: Fall 2023
+    course: Analysis of Algorithms (CSOR 4231)
+    detail: "Columbia University &mdash; final enrollment: 110+ students"
+
+seminars:
+  - term: "(Fall 2025)"
+    html: 'A Tasting of Interactive Proof Systems &mdash; <span style="color: #868f97;">notes coming soon.</span>'
+  - term: "(Spring 2025)"
+    html: 'Property Testing &mdash; <span style="color: #868f97;">notes coming soon.</span>'
+  - term: "(Summer 2024)"
+    html: "Differential Privacy &mdash; 6 talks based on Prof. Gautam Kamath's course."
+  - term: "(Spring 2024)"
+    html: 'Quantum Complexity Theory &mdash; <a href="https://drive.google.com/file/d/1N48GSYH_GH9y0GExs9dJc2k1tk4APkoc/view" target="_blank">talk 1 (definitions &amp; overview)</a>, <a href="notes/24sp-tcs-quantum/notes/QMA, Local-Hamiltonian, and Beyond.pdf" target="_blank">talk 6 on QMA and Local Hamiltonian Problems (with Andrew Yang)</a>. Co-organized semester-long seminar with the Columbia Undergraduate Learning Seminar in TCS.'
+  - term: "(Spring 2024)"
+    html: 'Cryptography &cap; TFNP &mdash; <a href="notes/24sp-coms-6261/TFNP_Hardness_Talk.pdf" target="_blank">&ldquo;The Journey from NP to TFNP Hardness&rdquo;</a> (with Akshat Yaparla); <a href="notes/24sp-coms-6261/BPR Presentation v.ff.pdf" target="_blank">&ldquo;Cryptographic Hardness of Finding Nash Equilibrium&rdquo;</a> (with <a href="https://about.yizhihuang.org/" target="_blank">Yizhi Huang</a>).'
+  - term: "(Spring 2024)"
+    html: 'Quantum Information Theory &mdash; <a href="notes/24sp-math-3952/talk/QMA_and_Local_Hamiltonian.pdf" target="_blank">two-hour talk</a> from interactive proof systems to quantum cryptography.'
+
+notes:
+  - course: "(Spring 2024) COMS 6998 Unconditional Lower Bounds and Derandomization"
+    html: '&mdash; <a href="notes/24sp-coms-6998/20240213lec5.pdf" target="_blank">week 5 (Håstad''s Switching Lemma &amp; \(\mathbb{F}_2\) Polynomials)</a>, <a href="notes/24sp-coms-6998/20240213lec8.pdf" target="_blank">week 8 (Fourier Analysis, Sandwiching Approximator &amp; Viola''s Theorem)</a>'
+  - course: "(Spring 2024) MATH 3952 Undergraduate Math Seminar"
+    html: '(Quantum Information Theory) &mdash; <a href="notes/24sp-math-3952/24sp-math-3952.html" target="_blank">full scribe notes</a>'
+  - course: "(Spring 2024) COMS 6261 Advanced Cryptography"
+    html: '(TFNP) &mdash; <a href="talks/TFNP Hierarchy - a Hitorical and Contextual Perspective.pdf" target="_blank">presentation</a>'
+
+programs:
+  - html: '<em>CS3 Summer High School Program</em> &mdash; <a href="talks/Session 8_ Slides.pdf" target="_blank">Why and how Cookie Monster tackles the ads attribution problem?</a>'
+  - html: "Columbia Math Directed Reading Program"

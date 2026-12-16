@@ -1,0 +1,40 @@
+- tag: "Boolean Function Monotonicity Testing"
+  title: "STOC '26 Virtual Session Poster Talk"
+  links:
+    - label: Poster
+      url: "talks/image.png"
+
+- tag: "Boolean Function Monotonicity Testing"
+  title: "Hour-Long Talk at the Cornell Theory Group (in Ithaca)"
+  links:
+    - label: Slides
+      url: "talks/Monotonicity_LB_Presentation.pdf"
+
+- tag: "Big Bird"
+  title: "Evaluating Optimization Queries: Methodology and Preliminary Results"
+  links:
+    - label: PATWG issue
+      url: "https://github.com/w3c/patwg/issues/60"
+    - label: slides
+      url: "talks/[PATWG] Evaluating Optimization Queries (LLP).pdf"
+
+- tag: "Ind. Sparse Vector via Target Charging"
+  title: "Adaptive Individual Accounting with Target Charging"
+  links:
+    - label: poster
+      url: "talks/ISV Poster.pdf"
+
+- tag: "Big Bird &amp; CityOS"
+  title: "Privacy-Preserving Architecture: From W3C Standards to Smart Cities"
+  links:
+    - label: poster
+      url: "talks/[SV] Poster Cookie Monster+CityOS.pdf"
+
+- tag: "Average-Case Hardness of TFNP in ROM"
+  title: "Proof of Sequential Work / Verifiable Delay Functions in ROM"
+  links:
+    - label: typed
+      url: "talks/literature.pdf"
+    - label: written
+      url: "talks/literature (written) (1).pdf"
+

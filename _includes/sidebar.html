@@ -1,0 +1,11 @@
+<div class="sidebar">
+  <div class="name monospace"><a href="#about">{{ site.title }}</a></div>
+  <div class="nav-items monospace">
+    {% for item in site.data.navigation %}
+    <div class="nav-item{% if forloop.first %} active-nav-item{% endif %}">
+      <a href="#{{ item.id }}">{{ item.label }}</a>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+

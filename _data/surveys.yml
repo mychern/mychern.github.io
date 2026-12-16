@@ -1,0 +1,16 @@
+- course: "(Spring 2025) Proof Complexity."
+  title: 'Equivalences between TFNP<sup>dt</sup> and Low-Level Proof Systems with an example in \(\mathbb{F}_2\)-Nullstellensatz'
+  url: "class-projects/Proof-Query-TFNP.pdf"
+
+- course: "(Spring 2024) Unconditional Lower Bounds &amp; Derandomization."
+  title: "Fractional Pseudorandom Generators and Bounded Fourier Tails: A Literature Review"
+  url: "class-projects/Fractional_PRGs_Literature_review_Final_.pdf"
+
+- course: "(Spring 2024) Unconditional Lower Bounds &amp; Derandomization."
+  title: "Bounding Threshold Formulas using Multiparty Communication Complexity Techniques"
+  url: "class-projects/Bounding THR.pdf"
+
+- course: "(Spring 2024) Advanced Cryptography."
+  title: "Path to a New Secure Reinforcement Learning Model — Explicit Construction as an IP and Cryptographic Implications"
+  url: "class-projects/TFNP comes to RL.pdf"
+
