@@ -30,26 +30,26 @@ groups:
       - title: "Magna Cum Laude"
         detail: "&mdash; Top 5-15% of the graduating engineering class at the time of graduation"
 
-  - id: high-school
-    heading: High School
-    items:
-      - title: 'Regeneron Science Talent Search <a href="https://www.societyforscience.org/regeneron-sts/2020-scholars/" target="_blank">2020 Scholar</a>'
-        links:
-          - label: arXiv
-            url: "https://arxiv.org/abs/2001.08075"
-      - title: "Shing-Tung Yau High School Science Awards"
-        detail: '&mdash; North America Regional 1st Prize; <a href="https://ymsc.tsinghua.edu.cn/en/info/1024/1166.htm" target="_blank">Global Honorable Mention (Top 10) in CS</a>, 2018'
-        links:
-          - label: arXiv
-            url: "https://arxiv.org/abs/2001.08075"
-      - title: "Michigan SEFMD, 2019"
-        detail: "&mdash; State Second Prize in Engineering; First in Engineering Mechanics Category"
-        links:
-          - label: arXiv
-            url: "https://arxiv.org/abs/2001.08075"
-      - title: "Michigan SEFMD, 2018"
-        detail: "&mdash; Category Honorable Mention"
-        links:
-          - label: JBiSE
-            url: "https://www.scirp.org/journal/paperinformation?paperid=84902"
-      - title: "AIME Qualifier"
+  # - id: high-school
+  #   heading: High School
+  #   items:
+  #     - title: 'Regeneron Science Talent Search <a href="https://www.societyforscience.org/regeneron-sts/2020-scholars/" target="_blank">2020 Scholar</a>'
+  #       links:
+  #         - label: arXiv
+  #           url: "https://arxiv.org/abs/2001.08075"
+  #     - title: "Shing-Tung Yau High School Science Awards"
+  #       detail: '&mdash; North America Regional 1st Prize; <a href="https://ymsc.tsinghua.edu.cn/en/info/1024/1166.htm" target="_blank">Global Honorable Mention (Top 10) in CS</a>, 2018'
+  #       links:
+  #         - label: arXiv
+  #           url: "https://arxiv.org/abs/2001.08075"
+  #     - title: "Michigan SEFMD, 2019"
+  #       detail: "&mdash; State Second Prize in Engineering; First in Engineering Mechanics Category"
+  #       links:
+  #         - label: arXiv
+  #           url: "https://arxiv.org/abs/2001.08075"
+  #     - title: "Michigan SEFMD, 2018"
+  #       detail: "&mdash; Category Honorable Mention"
+  #       links:
+  #         - label: JBiSE
+  #           url: "https://www.scirp.org/journal/paperinformation?paperid=84902"
+  #     - title: "AIME Qualifier"
